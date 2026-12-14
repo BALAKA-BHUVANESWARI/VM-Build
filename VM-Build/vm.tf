@@ -6,7 +6,7 @@ resource "azurerm_linux_virtual_machine" "East-Test-VM01" {
   zone = 1
   size                            = "Standard_B1s"
   admin_username                  = "azadmin"
-  admin_password                  = "Password@123"
+  admin_password                  = var.admin_password
   disable_password_authentication = false
  
   os_disk {
@@ -32,7 +32,7 @@ resource "azurerm_linux_virtual_machine" "East-Test-VM01" {
 #   zone = [2]
 #   size                            = "Standard_B1s"
 #   admin_username                  = "azadmin"
-#   admin_password                  = "Password@123"
+#   admin_password                  = var.admin_password
 #   disable_password_authentication = false
 #   custom_data                     = filebase64("nginx.sh")
 #   os_disk {
@@ -57,7 +57,7 @@ resource "azurerm_linux_virtual_machine" "East-Test-VM01" {
   #zone = 2
   #size                            = "Standard_B1s"
   #admin_username                  = "azadmin"
-  #admin_password                  = "Password@123"
+  #admin_password                  = var.admin_password
   #disable_password_authentication = false
   #custom_data                     = filebase64("nginx.sh")
   #os_disk {
@@ -83,7 +83,7 @@ resource "azurerm_linux_virtual_machine" "East-Test-VM01" {
 #   #availability_set_id = azurerm_availability_set.east-av-set.id
 #   size                            = "Standard_B1s"
 #   admin_username                  = "azadmin"
-#   admin_password                  = "Password@123"
+#   admin_password                  = var.admin_password
 #   disable_password_authentication = false
 #   custom_data                     = filebase64("nginx.sh")
 #   os_disk {
