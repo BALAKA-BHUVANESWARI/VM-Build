@@ -49,3 +49,10 @@ variable "Test-VM01-Name" {
 # variable "password" {
     
 # }
+
+# VM admin password: never stored in Git.
+# Set it before running Terraform, e.g.  set TF_VAR_admin_password=YourStrongPassword
+variable "admin_password" {
+  type      = string
+  sensitive = true
+}
