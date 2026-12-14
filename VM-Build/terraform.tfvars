@@ -12,4 +12,4 @@ Test-VM01-Name  = "East-web-VM01"
 # vm_size = "Standard_B1ls"
 # computer_name = "East-web-VM01"
 # username  = "azadmin"
-# password  = "Password@123"
+# admin_password: set with TF_VAR_admin_password, never in this file
